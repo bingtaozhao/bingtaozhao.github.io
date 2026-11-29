@@ -15,7 +15,7 @@ main:
     url: /education/
 
   - title: "Publications"
-    url: /prpublications/
+    url: /selpublications/
 
   - title: "Lab"
     url: /lab/
@@ -25,4 +25,3 @@ main:
 
   - title: "Join Us"
     url: /joinus/
-
