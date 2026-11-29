@@ -23,7 +23,7 @@ Funding
 ------
 * 主持国家自然科学青年基金、上海市自然科学基金、教育部重点实验室开放基金、上海高校市级重点课程等项目。
 
-Appointments, Awards and Honors
+Academic Services, Awards and Honors
 ------
 * 中国化工学会过滤与分离专业委员会委员、中国化工学会化工碳中和技术专业委员会委员；
 * 《热能动力工程》编委、Scientific Reports编委、Frontiers in Chemistry-Green and Sustainable Chemistry副主编等。
