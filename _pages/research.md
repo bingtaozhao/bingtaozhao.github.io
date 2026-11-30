@@ -18,5 +18,8 @@ Swirl flow, multiphase separatioin dyanamics, and process intensification
   * 二氧化碳捕集与利用;  
 CO2 capture and utilization  
 
-  * 燃烧污染物生成与排放控制  
-Air pollution control from combustion sources
+  * 燃烧污染物生成与控制;  
+Air pollution control from combustion sources  
+
+  * 微藻生物质能源化利用  
+Conversion of microalgae biomass to alternative energy
