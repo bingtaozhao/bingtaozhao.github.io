@@ -13,7 +13,7 @@ redirect_from:
 * 能源与环境交叉领域:  
 
   * 旋流多相流动、分离动力学与过程强化;  
-Swirl flow, multiphase separatioin dyanamics, and process intensification  
+Swirl flow, multiphase separation dynamics, and process intensification  
 
   * 二氧化碳捕集与利用;  
 CO2 capture and utilization  
